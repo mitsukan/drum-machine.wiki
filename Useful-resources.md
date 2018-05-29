@@ -11,4 +11,9 @@
 - [Access microphone from a browser - Javascript](https://stackoverflow.com/questions/27846392/access-microphone-from-a-browser-javascript)
 
 ### Dev-ops
+
 - [Node.js Heroku](https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up)
+
+### Drum Machines examples:
+
+- [Drummer](https://medium.com/offline-camp/offline-first-drum-machine-596bc1b0642b)
