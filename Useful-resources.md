@@ -16,6 +16,7 @@
 
 ### Dev-ops
 
+- [Travis CI javascript with NodeJS](https://docs.travis-ci.com/user/languages/javascript-with-nodejs/)
 - [Node.js Heroku](https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up)
 
 ### Drum Machines examples:
