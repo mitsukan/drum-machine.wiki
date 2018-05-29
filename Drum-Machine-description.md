@@ -10,4 +10,6 @@
 
 3. Features:
 * The user can upload own sound. 
-* The app is mobile device friendly. 
+* The app is mobile device friendly.
+* The app has sound effects.
+* User can adjust tempo.   
