@@ -1,3 +1,7 @@
+### General
+
+- [Howler.js audio library](https://github.com/goldfire/howler.js)
+
 ### Store audio files
 
 - [Using AWS S3 to Store Static Assets and File Uploads](https://devcenter.heroku.com/articles/s3)
