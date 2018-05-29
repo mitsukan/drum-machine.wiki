@@ -1,0 +1,10 @@
+### Store audio files
+
+- [Using AWS S3 to Store Static Assets and File Uploads](https://devcenter.heroku.com/articles/s3)
+- [Transloadit](https://elements.heroku.com/addons/transloadit)
+
+### Microphone input
+
+- [Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Basic_concepts_behind_Web_Audio_API)
+- [Web Audio Demos](http://webaudiodemos.appspot.com)
+- [Access microphone from a browser - Javascript](https://stackoverflow.com/questions/27846392/access-microphone-from-a-browser-javascript)
