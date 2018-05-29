@@ -1,0 +1,1 @@
+[Jasmine JavaScript testing framework](https://github.com/jasmine/jasmine#installation)
