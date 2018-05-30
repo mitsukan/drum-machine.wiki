@@ -16,6 +16,7 @@
 
 ### Dev-ops
 
+- [Cypress Docs including how to get it working with Continuous Integration](https://docs.cypress.io/guides/overview/why-cypress.html#)
 - [Travis CI javascript with NodeJS](https://docs.travis-ci.com/user/languages/javascript-with-nodejs/)
 - [Quickly create a .travis.yml for node projects](https://www.npmjs.com/package/travis.yml) THIS FIXED OUR ISSUES
 - [Node.js Heroku](https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up)
