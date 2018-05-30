@@ -9,3 +9,9 @@ We decided that the MVP for the project is to get a sound file on a webpage and 
 
 2 Day sprint planning:
 We broke down the specifications for the drum machine part of the app, and we decided that we should get the buttons and the sequencer working first so that we can scale to multiple instruments playing at the same time.
+
+Day 2: Wednesday 30th May
+
+Standup
+
+Vytis managed to sort out the Travis CI integration with GitHub using a travis.yml/package.json generator.
