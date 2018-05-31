@@ -24,3 +24,8 @@
 ### Drum Machines examples:
 
 - [Drummer](https://medium.com/offline-camp/offline-first-drum-machine-596bc1b0642b)
+
+### Hosting options for SPA:
+
+- [ZEIT](https://zeit.co/dashboard)
+
