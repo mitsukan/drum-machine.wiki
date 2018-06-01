@@ -30,3 +30,8 @@
 
 - [ZEIT](https://zeit.co/dashboard)
 
+### Animations using CSS
+
+- [Making CSS animations feel natural](https://css-tricks.com/making-css-animations-feel-natural/)
+- [Controlling CSS animations/transitions](https://css-tricks.com/controlling-css-animations-transitions-javascript/)
+
