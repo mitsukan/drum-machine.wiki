@@ -28,6 +28,7 @@
 
 ### Hosting options for SPA:
 
+- [Heroku](https://www.heroku.com/)
 - [ZEIT](https://zeit.co/dashboard)
 
 ### Animations using CSS
