@@ -36,3 +36,7 @@
 - [Making CSS animations feel natural](https://css-tricks.com/making-css-animations-feel-natural/)
 - [Controlling CSS animations/transitions](https://css-tricks.com/controlling-css-animations-transitions-javascript/)
 
+### Testing
+
+- [JS testing for 2018](https://medium.com/welldone-software/an-overview-of-javascript-testing-in-2018-f68950900bc3)
+
