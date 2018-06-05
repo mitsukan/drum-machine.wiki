@@ -9,13 +9,13 @@
 * The app will have real-time visuals connected with sounds. 
 
 3. Features:
-* The user can adjust global volume. 
-* The user can upload own sound sample. 
-* The app has FX.
+* The user can adjust global volume(on hold). 
+* The user can upload own sound sample(on hold). 
+* The app has FX(on hold).
 * The app has BPM/tempo alter function.
-* The app has a Solo track(s) function.
+* The app has a Solo track(s) function(on hold).
 * The app has mute/unmute track buttons.
-* The app has a button to regulate sound volume for each track. 
-* The user can download own preset in mp3/wav format. 
-* The app has two modes - the cool one and animal farm. 
+* The app has a button to regulate sound volume for each track(on hold). 
+* The user can download own preset in mp3/wav format(on hold). 
+* The app has modes. 
 * The app is mobile device friendly.   
