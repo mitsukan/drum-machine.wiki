@@ -35,6 +35,7 @@
 
 - [Making CSS animations feel natural](https://css-tricks.com/making-css-animations-feel-natural/)
 - [Controlling CSS animations/transitions](https://css-tricks.com/controlling-css-animations-transitions-javascript/)
+- [Changing img src using JQuery](https://stackoverflow.com/questions/554273/changing-the-image-source-using-jquery?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa)
 
 ### Testing
 
